@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego del 15</title>
+    <style>
+        #tablero {
+            display: grid;
+            grid-template-columns: repeat(4, 70px);
+            grid-template-rows: repeat(4, 70px);
+            gap: 5px;
+        }
+
+        .casilla {
+            width: 70px;
+            height: 70px;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .vacia {
+            background-color: white;
+            border: 1px solid white;
+            cursor: default;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Juego del 15</h1>
+
+    <div id="tablero"></div>
+
+    <p id="mensaje"></p>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
