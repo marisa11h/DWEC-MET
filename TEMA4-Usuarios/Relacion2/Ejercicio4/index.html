@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Crowdrise</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+
+    <div class="tarjeta">
+        <div class="panel-izquierdo">
+            <div class="logo">crowdrise</div>
+            <div class="ilustracion-texto">
+                <p>Únete a nuestra comunidad</p>
+            </div>
+            <div class="copyright">© 2018 Crowdrise</div>
+        </div>
+
+        <div class="panel-derecho">
+            <h1>Welcome to Crowdrise</h1>
+            <p class="subtitulo">Let's get you all set up so you can verify your nonprofit and begin setting up your first campaign!</p>
+            <p class="login-link">Already have an account? <a href="#">Log in.</a></p>
+
+            <form id="formulario">
+                <div class="fila">
+                    <div class="campo">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" placeholder="Peter" required>
+                        <span id="errFirstName" class="mensaje-error">Mínimo 2 letras, sin números</span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" placeholder="Deltondo" required>
+                        <span id="errLastName" class="mensaje-error">Mínimo 2 letras, sin números</span>
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="phone">Phone</label>
+                        <input type="text" id="phone" placeholder="949-867-5309" required>
+                        <span id="errPhone" class="mensaje-error">Formato: 9 dígitos o XXX-XXX-XXXX</span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="pdeltondo@crowdrise.com" required>
+                        <span id="errEmail" class="mensaje-error">Introduce un email válido</span>
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="••••••••••" required>
+                        <span id="errPassword" class="mensaje-error">Mín. 8 caracteres, 1 mayúscula y 1 número</span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" placeholder="••••••••••" required>
+                        <span id="errConfirm" class="mensaje-error">Las contraseñas no coinciden</span>
+                    </div>
+                </div>
+
+                <div class="checkboxes">
+                    <label class="check-label">
+                        <input type="checkbox" id="emailsCheck">
+                        Yes, I want to receive Crowdrise's emails
+                    </label>
+                    <label class="check-label">
+                        <input type="checkbox" id="termsCheck" required>
+                        I agree to the <a href="#">Terms</a>, <a href="#">Privacy Policy</a> and <a href="#">Fees</a>.
+                    </label>
+                </div>
+
+                <button type="submit" id="submit" disabled>Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="./js/validaciones.js"></script>
+</body>
+</html>

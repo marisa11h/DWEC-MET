@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1 - Expresiones Regulares</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h2>Comprobación Ejercicio 1</h2>
+
+        <div class="prueba">
+            <label for="inMayuscula">1. validarMayuscula (al menos 1 mayúscula):</label>
+            <div class="fila-input">
+                <input type="text" id="inMayuscula" placeholder="Ej: holaMundo">
+                <span id="resMayuscula" class="resultado">false</span>
+            </div>
+        </div>
+
+        <div class="prueba">
+            <label for="inEspecial">2. validarCaracteresEspeciales (!@#$%^&):</label>
+            <div class="fila-input">
+                <input type="text" id="inEspecial" placeholder="Ej: clave@123">
+                <span id="resEspecial" class="resultado">false</span>
+            </div>
+        </div>
+
+        <div class="prueba">
+            <label for="inCorreo">3. validarCorreo (formato email):</label>
+            <div class="fila-input">
+                <input type="text" id="inCorreo" placeholder="Ej: usuario@dominio.com">
+                <span id="resCorreo" class="resultado">false</span>
+            </div>
+        </div>
+
+        <div class="prueba">
+            <label for="inTarjeta">4. validarTarjetaCredito (16 dígitos):</label>
+            <div class="fila-input">
+                <input type="text" id="inTarjeta" placeholder="Ej: 1234-5678-1234-5678">
+                <span id="resTarjeta" class="resultado">false</span>
+            </div>
+        </div>
+
+        <div class="prueba">
+            <label for="inLongitud">5. validarLongitud (mínimo 8 caracteres):</label>
+            <div class="fila-input">
+                <input type="text" id="inLongitud" placeholder="Ej: 12345678">
+                <span id="resLongitud" class="resultado">false</span>
+            </div>
+        </div>
+
+        <div class="prueba">
+            <label for="inNumero">6. validarNumero (al menos 1 dígito):</label>
+            <div class="fila-input">
+                <input type="text" id="inNumero" placeholder="Ej: texto9">
+                <span id="resNumero" class="resultado">false</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/validaciones.js"></script>
+</body>
+</html>
