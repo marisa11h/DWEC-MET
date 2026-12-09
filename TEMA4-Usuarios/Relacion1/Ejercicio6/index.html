@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 6 - Colores</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            width: 400px;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <img id="titulo" alt="Adivina los colores" width="400">
+
+    <p>
+        Pasa el ratón por encima de los códigos hexadecimales
+        para descubrir el color que representan.
+    </p>
+
+    <h2>Tabla de colores</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Color hexadecimal</th>
+            </tr>
+        </thead>
+
+        <tbody id="colores">
+        </tbody>
+    </table>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
