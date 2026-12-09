@@ -1,0 +1,8 @@
+pasos:
+
+1.-Obtener los datos. (Import)
+2.-Tratar los datos. (Crear las tarjetas)
+parámetros = imagen, titulo, categoría y precio y también tiene un botón para añadir al carrito.
+3.-Mostrar todas las tarjetas
+4.-Crear la función para añadir los productos.
+5.-Lo del carrito.
