@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.tarjeta {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 440px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.grupo-botones {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-crear { background-color: #2ecc71; }
+.btn-crear:hover { background-color: #27ae60; }
+
+.btn-leer { background-color: #3498db; }
+.btn-leer:hover { background-color: #2980b9; }
+
+.btn-borrar { background-color: #e74c3c; }
+.btn-borrar:hover { background-color: #c0392b; }
+
+.resultado {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #3498db;
+    font-size: 14px;
+    color: #333;
+    min-height: 45px;
+}
