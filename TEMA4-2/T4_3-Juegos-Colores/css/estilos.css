@@ -1,0 +1,80 @@
+body {
+    background-color: #232323;
+    margin: 0;
+    font-family: "Montserrat", "Avenir", Arial, sans-serif;
+}
+
+header {
+    background-color: #2c8e99;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    transition: background-color 0.4s;
+}
+
+h1 {
+    margin: 0;
+    font-weight: normal;
+    line-height: 1.2;
+    font-size: 1.8rem;
+}
+
+#colorDisplay {
+    font-size: 3.2rem;
+    font-weight: 500;
+}
+
+#franja {
+    background-color: white;
+    height: 30px;
+    text-align: center;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+button {
+    border: none;
+    background: none;
+    text-transform: uppercase;
+    height: 100%;
+    font-weight: 700;
+    color: #2c8e99;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    outline: none;
+}
+
+button:hover, .seleccionado {
+    background-color: #2c8e99;
+    color: white;
+}
+
+#mensaje {
+    display: inline-block;
+    width: 150px;
+    font-weight: bold;
+    color: #232323;
+    font-size: 0.9rem;
+}
+
+#contenedor {
+    max-width: 600px;
+    margin: 25px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.cuadro {
+    background-color: purple;
+    padding-bottom: 100%; /* Mantiene proporción cuadrada 1:1 */
+    border-radius: 15%;
+    cursor: pointer;
+    transition: background-color 0.4s, opacity 0.3s;
+}
