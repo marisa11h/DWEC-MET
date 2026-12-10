@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Catálogo de Recetas DAW</title>
+ <link rel="stylesheet" href="./css/estilos.css">
+ <script src="./js/app.js" defer></script>
+</head>
+<body>
+ <header class="cabecera">
+ <div class="contenedor">
+ <h1>Catálogo de Recetas</h1>
+ <p>Explora, filtra y guarda tus recetas favoritas</p>
+ </div>
+ </header>
+ <main class="contenedor">
+ <section id="panelEstadisticas" class="estadisticas" aria-label="Estadísticas del catálogo">
+ <div class="stat-card">
+ <span class="stat-label">Recetas mostradas</span>
+ <strong id="statVisibles">0</strong>
+ </div>
+ <div class="stat-card">
+ <span class="stat-label">Tiempo medio</span>
+ <strong id="statTiempoMedio">0 min</strong>
+ </div>
+ <div class="stat-card">
+ <span class="stat-label">Mejor valorada</span>
+ <strong id="statMejorValorada">-</strong>
+ </div>
+ </section>
+ <section class="panel-controles" aria-label="Filtros y búsqueda">
+ <div class="control-grupo">
+ <label for="buscador">Buscar receta</label>
+ <input type="search" id="buscador" placeholder="Ej. tortilla, paella, curry...">
+ </div>
+ <div class="control-grupo">
+ <label for="filtroCategoria">Categoría</label>
+ <select id="filtroCategoria">
+ <option value="">Todas las categorías</option>
+ </select>
+ </div>
+ <div class="control-grupo">
+ <label for="filtroDificultad">Dificultad</label>
+ <select id="filtroDificultad">
+ <option value="">Todas</option>
+ <option value="Fácil">Fácil</option>
+ <option value="Media">Media</option>
+ <option value="Difícil">Difícil</option>
+ </select>
+ </div>
+ <div class="control-grupo">
+ <label for="ordenarPor">Ordenar por</label>
+ <select id="ordenarPor">
+ <option value="defecto">Por defecto (ID)</option>
+ <option value="nombre-asc">Nombre (A–Z)</option>
+ <option value="tiempo-asc">Tiempo total (menor a mayor)</option>
+ <option value="valoracion-desc">Valoración (mayor a menor)</option>
+ </select>
+ </div>
+ <div class="control-acciones">
+ <label class="checkbox-fav">
+ <input type="checkbox" id="soloFavoritos">
+ Solo favoritos
+ </label>
+ <button type="button" id="btnReset" class="btn-secundario">Restablecer</button>
+ </div>
+ </section>
+ <div class="barra-estado">
+ <p id="contadorResultados">Cargando recetas...</p>
+ </div>
+ <div id="mensajeEstado" class="mensaje-estado oculto" role="alert"></div>
+ <section id="gridRecetas" class="grid-recetas" aria-live="polite"></section>
+ </main>
+ <dialog id="modalDetalle" class="modal">
+ <div class="modal-contenido">
+ <header class="modal-cabecera">
+ <div>
+ <span id="modalCategoria" class="badge"></span>
+ <h2 id="modalTitulo"></h2>
+ </div>
+ <button type="button" id="btnCerrarModal" class="btn-cerrar" aria-label="Cerrar
+detalle">&times;</button>
+ </header>
+ <div id="modalCuerpo" class="modal-cuerpo"></div>
+ </div>
+ </dialog>
+ <footer class="pie">
+ <p>IES Ilíberis · Desarrollo de Aplicaciones Web (DWEC)</p>
+ </footer>
+</body>
+</html>

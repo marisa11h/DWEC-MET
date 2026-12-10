@@ -1,0 +1,322 @@
+:root {
+ --color-primario: #d95d39;
+ --color-primario-oscuro: #b84827;
+ --color-fondo: #f6f7f9;
+ --color-tarjeta: #ffffff;
+ --color-texto: #222831;
+ --color-texto-suave: #5c6672;
+ --color-borde: #e1e5eb;
+ --radio: 10px;
+ --sombra: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+* {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+}
+body {
+ font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+ background-color: var(--color-fondo);
+ color: var(--color-texto);
+ line-height: 1.5;
+}
+.contenedor {
+ width: 92%;
+ max-width: 1200px;
+ margin: 0 auto;
+}
+.cabecera {
+ background: linear-gradient(135deg, #2b2d42, #3d405b);
+ color: #ffffff;
+ padding: 2rem 0;
+ margin-bottom: 1.8rem;
+}
+.cabecera h1 {
+ font-size: 1.9rem;
+ margin-bottom: 0.3rem;
+}
+.cabecera p {
+ color: #d8dce6;
+ font-size: 0.95rem;
+}
+.estadisticas {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+ gap: 1rem;
+ margin-bottom: 1.5rem;
+}
+.stat-card {
+ background-color: var(--color-tarjeta);
+ padding: 1rem 1.25rem;
+ border-radius: var(--radio);
+ border: 1px solid var(--color-borde);
+ box-shadow: var(--sombra);
+}
+.stat-label {
+ display: block;
+ font-size: 0.8rem;
+ color: var(--color-texto-suave);
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+}
+.stat-card strong {
+ font-size: 1.25rem;
+ color: var(--color-primario);
+}
+.panel-controles {
+ background-color: var(--color-tarjeta);
+ padding: 1.25rem;
+ border-radius: var(--radio);
+ border: 1px solid var(--color-borde);
+ box-shadow: var(--sombra);
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+ gap: 1rem;
+ align-items: end;
+ margin-bottom: 1.25rem;
+}
+.control-grupo label {
+ display: block;
+ font-size: 0.85rem;
+ font-weight: 600;
+ margin-bottom: 0.35rem;
+ color: var(--color-texto);
+}
+.control-grupo input,
+.control-grupo select {
+ width: 100%;
+ padding: 0.6rem 0.75rem;
+ border: 1px solid var(--color-borde);
+ border-radius: 6px;
+ font-size: 0.95rem;
+ background-color: #fff;
+}
+.control-grupo input:focus,
+.control-grupo select:focus {
+ outline: none;
+ border-color: var(--color-primario);
+}
+.control-acciones {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 0.75rem;
+ flex-wrap: wrap;
+}
+.checkbox-fav {
+ display: flex;
+ align-items: center;
+ gap: 0.4rem;
+ font-size: 0.9rem;
+ font-weight: 600;
+ cursor: pointer;
+}
+.barra-estado {
+ margin-bottom: 1rem;
+ font-weight: 600;
+ color: var(--color-texto-suave);
+}
+.mensaje-estado {
+ background-color: #fff3cd;
+ color: #856404;
+ border: 1px solid #ffeeba;
+ padding: 1.2rem;
+ border-radius: var(--radio);
+ text-align: center;
+ margin-bottom: 1.5rem;
+ font-weight: 500;
+}
+.mensaje-estado.error {
+ background-color: #f8d7da;
+ color: #721c24;
+ border-color: #f5c6cb;
+}
+.oculto {
+ display: none;
+}
+.grid-recetas {
+ display: grid;
+ grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+ gap: 1.4rem;
+ margin-bottom: 3rem;
+}
+.tarjeta-receta {
+ background-color: var(--color-tarjeta);
+ border: 1px solid var(--color-borde);
+ border-radius: var(--radio);
+ padding: 1.3rem;
+ box-shadow: var(--sombra);
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ transition: transform 0.2s, box-shadow 0.2s;
+}
+.tarjeta-receta:hover {
+ transform: translateY(-3px);
+ box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+.tarjeta-top {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ margin-bottom: 0.75rem;
+}
+.badge {
+ background-color: #eef2ff;
+ color: #3730a3;
+ font-size: 0.75rem;
+ font-weight: 700;
+ padding: 0.25rem 0.65rem;
+ border-radius: 20px;
+ text-transform: uppercase;
+}
+.btn-fav {
+ background: none;
+ border: none;
+ font-size: 1.35rem;
+ cursor: pointer;
+ color: #cbd5e1;
+ transition: color 0.2s, transform 0.15s;
+}
+.btn-fav.activo {
+ color: #e63946;
+}
+.btn-fav:hover {
+ transform: scale(1.15);
+}
+.tarjeta-receta h3 {
+ font-size: 1.2rem;
+ margin-bottom: 0.5rem;
+ color: var(--color-texto);
+}
+.descripcion-breve {
+ font-size: 0.9rem;
+ color: var(--color-texto-suave);
+ margin-bottom: 1rem;
+}
+.meta-info {
+ display: flex;
+ justify-content: space-between;
+ font-size: 0.85rem;
+ color: var(--color-texto-suave);
+ border-top: 1px solid var(--color-borde);
+ border-bottom: 1px solid var(--color-borde);
+ padding: 0.6rem 0;
+ margin-bottom: 1rem;
+}
+.btn-primario {
+ width: 100%;
+ background-color: var(--color-primario);
+ color: #ffffff;
+ border: none;
+ padding: 0.65rem 1rem;
+ border-radius: 6px;
+ font-size: 0.95rem;
+ font-weight: 600;
+ cursor: pointer;
+ transition: background-color 0.2s;
+}
+.btn-primario:hover {
+ background-color: var(--color-primario-oscuro);
+}
+.btn-secundario {
+ background-color: #e2e8f0;
+ color: #1e293b;
+ border: none;
+ padding: 0.6rem 0.9rem;
+ border-radius: 6px;
+ font-size: 0.9rem;
+ font-weight: 600;
+ cursor: pointer;
+}
+.btn-secundario:hover {
+ background-color: #cbd5e1;
+}
+.modal {
+ border: none;
+ border-radius: 12px;
+ padding: 0;
+ width: 92%;
+ max-width: 650px;
+ margin: auto;
+ box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+.modal::backdrop {
+ background-color: rgba(15, 23, 42, 0.6);
+}
+.modal-cabecera {
+ display: flex;
+ justify-content: space-between;
+ align-items: flex-start;
+ padding: 1.4rem 1.6rem;
+ border-bottom: 1px solid var(--color-borde);
+ background-color: #fafafa;
+}
+.modal-cabecera h2 {
+ margin-top: 0.4rem;
+ font-size: 1.5rem;
+}
+.btn-cerrar {
+ background: none;
+ border: none;
+ font-size: 1.8rem;
+ line-height: 1;
+ cursor: pointer;
+ color: var(--color-texto-suave);
+}
+.modal-cuerpo {
+ padding: 1.6rem;
+ max-height: 75vh;
+ overflow-y: auto;
+}
+.modal-resumen {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 1rem;
+ background-color: var(--color-fondo);
+ padding: 0.85rem 1rem;
+ border-radius: 8px;
+ margin-bottom: 1.25rem;
+ font-size: 0.9rem;
+}
+.modal-seccion {
+ margin-bottom: 1.25rem;
+}
+.modal-seccion h4 {
+ font-size: 1.05rem;
+ margin-bottom: 0.5rem;
+ color: var(--color-primario);
+}
+.lista-ingredientes,
+.lista-pasos {
+ padding-left: 1.3rem;
+}
+.lista-ingredientes li,
+.lista-pasos li {
+ margin-bottom: 0.35rem;
+}
+.alergenos-box {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 0.5rem;
+}
+.tag-alergeno {
+ background-color: #fee2e2;
+ color: #991b1b;
+ padding: 0.25rem 0.6rem;
+ border-radius: 4px;
+ font-size: 0.82rem;
+ font-weight: 600;
+}
+.sin-alergenos {
+ color: #166534;
+ font-weight: 600;
+ font-size: 0.9rem;
+}
+.pie {
+ text-align: center;
+ padding: 1.5rem;
+ color: var(--color-texto-suave);
+ font-size: 0.85rem;
+ border-top: 1px solid var(--color-borde);
+}
