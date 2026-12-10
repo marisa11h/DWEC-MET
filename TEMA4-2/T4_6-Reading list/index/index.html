@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Reading List</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script src="../js/main.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <div class="circulo-exterior">
+                <div class="circulo-medio">
+                    <div class="circulo-interior"></div>
+                </div>
+            </div>
+        </div>
+        <h1>The Reading List</h1>
+    </header>
+
+    <main class="contenedor">
+        <section class="panel-formulario">
+            <h2>Book</h2>
+            <form id="bookForm">
+                <div class="campo">
+                    <label for="title">Title</label>
+                    <input type="text" id="title" required>
+                </div>
+
+                <div class="fila-doble">
+                    <div class="campo">
+                        <label for="author">Author</label>
+                        <input type="text" id="author" required>
+                    </div>
+                    <div class="campo">
+                        <label for="genre">Genre</label>
+                        <input type="text" id="genre" required>
+                    </div>
+                </div>
+
+                <hr class="separador">
+
+                <button type="submit" id="btnAdd">Add Book</button>
+            </form>
+        </section>
+        <section class="panel-lista">
+            <h2>My Reading List</h2>
+            <ul id="listaLibros">
+            </ul>
+            <p id="contadorLibros">Books Read: 0 of 0</p>
+        </section>
+    </main>
+
+</body>
+</html>
