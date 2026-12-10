@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grocery Bud</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="./css/estilos.css">
+    <script src="./js/main.js" defer></script>
+</head>
+<body>
+
+    <section class="tarjeta">
+        <form id="groceryForm">
+            <p id="alerta" class="alerta"></p>
+            <h1>Grocery Bud</h1>
+            <div class="control-formulario">
+                <input type="text" id="groceryInput" placeholder="e.g. eggs">
+                <button type="submit" id="btnSubmit">Submit</button>
+            </div>
+        </form>
+
+        <div id="contenedorLista" class="contenedor-lista oculto">
+            <div id="groceryList" class="grocery-list">
+            </div>
+            <button type="button" id="btnClear" class="btn-clear">Clear Items</button>
+        </div>
+    </section>
+
+</body>
+</html>
+

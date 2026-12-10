@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #c1d72e;
+    color: #ffffff;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    text-align: center;
+    padding: 30px 20px;
+    min-height: 100vh;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-weight: 300;
+    font-size: 2.6rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-weight: 300;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.instrucciones {
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+
+#botonesAbecedario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 820px;
+    margin: 0 auto 35px;
+    justify-content: flex-start;
+}
+
+.letra-btn {
+    background-color: #ffffff;
+    color: #c1d72e;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    width: 34px;
+    height: 36px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.letra-btn:hover:not(:disabled) {
+    background-color: #c1d72e;
+    color: #ffffff;
+}
+
+.letra-btn:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+#categoriaDisplay {
+    font-size: 1.35rem;
+    font-weight: 300;
+    margin-bottom: 25px;
+}
+
+
+#palabraOculta {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 25px;
+    min-height: 45px;
+}
+
+.hueco-letra {
+    font-size: 2rem;
+    font-weight: 300;
+    width: 24px;
+    text-align: center;
+}
+
+#vidasDisplay {
+    font-size: 1.35rem;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+#pistaDisplay {
+    font-size: 1.1rem;
+    font-style: italic;
+    min-height: 24px;
+    margin-bottom: 20px;
+}
+
+.controles {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.controles button {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    padding: 12px 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.25s;
+}
+
+.controles button:hover {
+    background-color: #ffffff;
+    color: #c1d72e;
+}
