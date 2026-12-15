@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD de recetas</title>
+</head>
+<body>
+    <form action="">
+        <h1> CRUD de recetas</h1>
+        <p>
+            <label for="id">Id: </label>
+            <input type="text" name="id" id="id">
+        </p>
+        <p>
+            <label for="nombre">Nombre: </label>
+            <input type="text" name="nombre" id="nombre">
+        </p>
+        <p>
+            <label for="descripcion">Descripción: </label>
+            <textarea name="descripcion" id="descripcion"></textarea>
+        </p>
+
+        <p>
+            <button type="button" id="obtener">Obtener</button>
+            <button type="button" id="crear">Crear</button>
+            <button type="button" id="actualizarentero">Actualizar entero</button>
+            <button type="button" id="actualizarparte">Actualizar parte</button>
+            <button type="button" id="eliminar">Eliminar</button>
+        </p>
+    </form>
+
+    <div id="listadorecetas"></div>
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
